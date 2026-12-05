@@ -27,7 +27,7 @@ jobs:
           python -m pip install --upgrade pip    
           python -m pip install -r requirements-dev.txt
       - name: Lint
-        ruff check .
+        run: ruff check .
       - name: Format check
         run: ruff format --check .
       - name: Tests
