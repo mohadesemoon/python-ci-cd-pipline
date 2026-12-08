@@ -33,10 +33,11 @@ jobs:
       - name: Tests
         run: |
           python -m pytests tests/ --verbose \
-            --cov=app.counter --cov-report=term-missing \             
+            --cov=app \
+            --cov-report=term-missing \             
             --cov-fail-under=80
       - name: SAST (Bandit)
-        run: bandit -r app.counter/
+        run: bandit -r app/
       - name: Dependency audit
         run: pip-audit -r requirements-dev.txt
 
