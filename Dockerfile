@@ -3,6 +3,6 @@ WORKDIR /app
 ENV PYTHONDONTWRITEBYTECODE=1
 ENV PYTHONUNBUFFERED=1
 RUN useradd --system --create-home appuser
-COPY python-ci-cd-pipline ./python-ci-cd-pipline/
+COPY app/ ./app/
 USER appuser
 ENTRYPOINT ["python", "-m", "counter.py"]
