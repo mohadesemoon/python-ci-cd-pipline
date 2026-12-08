@@ -5,4 +5,4 @@ ENV PYTHONUNBUFFERED=1
 RUN useradd --system --create-home appuser
 COPY app/ ./app/
 USER appuser
-ENTRYPOINT ["python", "-m", "counter.py"]
+ENTRYPOINT ["python", "-m", "app.counter"]

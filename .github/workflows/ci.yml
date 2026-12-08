@@ -62,7 +62,7 @@ jobs:
       - name: Build image
         run: docker build -t "$IMAGE:$TAG" -t "$IMAGE:latest" .
       - name: Smoke test
-        run: docker run --rm "$IMAGE:$TAG" --help
+        run: docker run --rm --entrypoint python "$IMAGE:$TAG" -c "import app.counter"
       - name: Login to GHCR
         env:
           REGISTRY_TOKEN: ${{ secrets.GITHUB_TOKEN }}
