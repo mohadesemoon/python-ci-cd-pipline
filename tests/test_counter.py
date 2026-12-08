@@ -1,4 +1,4 @@
-from wordcounter.main import count_words, main
+from app.counter import count_words, main
 
 
 def test_count_words_basic():
