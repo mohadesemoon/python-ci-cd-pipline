@@ -32,7 +32,7 @@ jobs:
         run: ruff format --check .
       - name: Tests
         run: |
-          python -m pytests tests/ --verbose \
+          python -m pytest tests/ --verbose \
             --cov=app \
             --cov-report=term-missing \             
             --cov-fail-under=80
